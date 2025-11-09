@@ -1,8 +1,8 @@
 import zipfile
 import pathlib
 
-def file_compressor(filepaths , directory ):
-    destinationpath = pathlib.Path(directory , 'compressed.zip')
+def file_compressor(filepaths , directory , file_name):
+    destinationpath = pathlib.Path(directory , file_name + ".zip")
     with zipfile.ZipFile(destinationpath, 'w') as newzip:
         for filepath in filepaths:
             filepath = pathlib.Path(filepath)
